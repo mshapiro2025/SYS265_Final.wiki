@@ -3,6 +3,6 @@
 ## rvtm
 | Requirement | Description | Test |
 |-------------|-------------|------|
-|             |             |      |
-|             |             |      |
-|             |             |      |
+|Routing Works|Sytems can talk to one another and route to the internet.|      |
+|Domain users created|Domain users are created and have appropriate permissions.|      |
+|Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|      |
