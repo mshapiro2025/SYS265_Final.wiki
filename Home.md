@@ -6,9 +6,9 @@
 ## rvtm
 | Requirement | Description | Test |
 |-------------|-------------|------|
-|Routing Works|Sytems can talk to one another and route to the internet.|[[1]]|
-|Domain users created|Domain users are created and have appropriate permissions.|      |
-|Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[[3]]|
+|Routing Works|Sytems can talk to one another and route to the internet.|[1](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-routing)|
+|Domain users created|Domain users are created and have appropriate permissions.| [2](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-domain-joined-workstations)     |
+|Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[3](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-redundant-adds--dns)|
 
 ## [[Build Documentation]]
 * [[FW1]]
