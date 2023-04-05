@@ -1,5 +1,13 @@
 # Milestone 1
 
+## Network Configuration
+```
+IP: 172.16.1.12
+Gateway: 172.16.1.2
+Subnet: 255.255.255.0
+DNS1: 172.16.1.2
+```
+
 ## Configure DC1 with AD and DNS
 1. Use sconfig to configure network settings, change name, and set update to manual.
 2. Reboot
