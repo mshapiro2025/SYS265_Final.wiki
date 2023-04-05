@@ -1,5 +1,14 @@
 # Milestone 1
 
+## Network Configuration
+```
+IP: 172.16.1.14
+Gateway: 172.16.1.2
+Subnet: 255.255.255.0
+DNS1: 172.16.1.12
+DNS1: 172.16.1.13
+```
+
 ## Configure MGMT
 1. Configure network settings and hostname.
 2. Reboot.
