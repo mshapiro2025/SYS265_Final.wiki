@@ -11,10 +11,11 @@
 |Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[3](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-redundant-adds--dns)|
 
 ## [[Build Documentation]]
-### [Network Map](https://github.com/mshapiro2025/SYS265_Final/blob/main/SYS265%20Final.jpeg)
 * [[FW1]]
 * [[DC1]]
 * [[DC2]]
 * [[MGMT1]]
 * [[W1]]
 * [[W2]]
+
+## [Network Map](https://github.com/mshapiro2025/SYS265_Final/blob/main/SYS265%20Final.jpeg)
