@@ -8,6 +8,7 @@
 |Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|      |
 
 ## [[Build Documentation]]
+* [[FW1]]
 * [[DC1]]
 * [[DC2]]
 * [[MGMT1]]
