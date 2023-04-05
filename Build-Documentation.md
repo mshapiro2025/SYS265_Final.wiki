@@ -1,12 +1,12 @@
 # Milestone One
 
-## Configure FW
+## [Configure FW](FW1)
 1. Edit network adapters
 2. Snapshot
 3. Assign interfaces
 4. Assign static IPs to WAN and LAN
 
-## Configure W1
+## [Configure W1](W1)
 1. Go to Network and Sharing Center -> Properties -> IPv4 -> Properties
 2. Assign IP manually with DNS and default gateway of FW
 3. Navigate to FW address in browser and log in with default credentials
@@ -17,7 +17,7 @@
 8. Go to Windows Defender Firewall -> Advanced Settings -> Inbound Rules -> Enable File and Printer Sharing (Echo Request - ICMPv4-In) and Outbound Rules -> Enable File and Printer Sharing (Echo Request - ICMPv4-Out)
 9. When the domain is up, go to File Explorer -> This PC -> Properties -> Change Settings under Computer name, domain, and workgroup settings -> Change -> enter domain name -> enter domain admin credentials
 
-## Configure W2
+## [Configure W2](W2)
 1. Go to Network and Sharing Center -> Properties -> IPv4 -> Properties
 2. Assign IP manually with DNS and default gateway of FW
 3. Change W1 hostname with File Explorer -> This PC -> Properties -> Rename
@@ -26,7 +26,7 @@
 6. Go to Windows Defender Firewall -> Advanced Settings -> Inbound Rules -> Enable File and Printer Sharing (Echo Request - ICMPv4-In) and Outbound Rules -> Enable File and Printer Sharing (Echo Request - ICMPv4-Out)
 7. When the domain is up, go to File Explorer -> This PC -> Properties -> Change Settings under Computer name, domain, and workgroup settings -> Change -> enter domain name -> enter domain admin credentials
 
-## Configure DC1 with AD and DNS
+## [Configure DC1 with AD and DNS](DC1)
 1. Use sconfig to configure network settings, change name, and set update to manual.
 2. Reboot
 3. Install AD using `Install-WindowsFeature AD-Domain-Services -IncludeManagmentTools`
@@ -34,13 +34,13 @@
 5. reboot
 6. Login with AD account
 
-## Configure DC2 with AD and DNS
+## [Configure DC2 with AD and DNS](DC2)
 1. Use sconfig to configure network settings, change name, and set update to manual
 2. Reboot
 3. Install AD with 'Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools' + 'Get-Command -Module ADDSDeployment' + 'Set-DnsClientServerAddress -InterfaceAlias <Ethernet> -ServerAddresses <IP address for DC1>' + 'Install-ADDSDomainController -InstallDns -Credential (Get-Credential <Domain Name\Administrator>) -DomainName <DomainName> -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText "<Administrator Password>" -Force)'
 4. Confirm with 'Get-ADDomainController'
 
-## Configure MGMT
+## [Configure MGMT](MGMT1)
 1. Configure network settings and hostname.
 2. Reboot.
 3. Join to domain.
