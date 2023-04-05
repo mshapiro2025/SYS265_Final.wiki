@@ -1,4 +1,3 @@
-# Milestone One
 
 ## [Configure FW](FW1)
 
