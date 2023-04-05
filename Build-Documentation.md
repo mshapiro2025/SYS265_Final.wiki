@@ -1,5 +1,7 @@
 # Milestone One
 
+## Configure FW
+
 ## Configure DC1 with AD and DNS
 1. Use sconfig to configure network settings, change name, and set update to manual.
 2. Reboot
@@ -18,3 +20,5 @@
 7. Configure adm and unprivileged accounts.
 8. Add reverse lookup zone in DNS manager.
 9. Add A records for machines on network.
+
+## Configure Workstations
