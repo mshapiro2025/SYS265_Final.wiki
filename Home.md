@@ -5,7 +5,7 @@
 |-------------|-------------|------|
 |Routing Works|Sytems can talk to one another and route to the internet.|[[1]]|
 |Domain users created|Domain users are created and have appropriate permissions.|      |
-|Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|      |
+|Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[[3]]|
 
 ## [[Build Documentation]]
 * [[FW1]]
