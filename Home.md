@@ -10,9 +10,9 @@
 |Domain users created|Domain users are created and have appropriate permissions.| [2](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-domain-joined-workstations)     |
 |Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[3](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-redundant-adds--dns)|
 |Redundant Linux DHCP|DHCP1 and DHCP2 provide redundant DHCP services to the LAN.| |
-|Ansible Controller and Nodes Configured|Ansible is configured and can control the entire domain, with the exception of Windows workstations and the firewall.| |
+|Ansible Controller and Nodes Configured|Ansible is configured and can control the entire domain, with the exception of Windows workstations and the firewall.|[5](https://i.imgur.com/pdPIp0t.png) |
 | Util is domain joined|Util is domain joined and can be logged into by a domain user| |
-|MGMT02 configured|MGMT2 is configured with ansible installed| |
+|MGMT02 configured|MGMT2 is configured with ansible installed| [5](https://i.imgur.com/pdPIp0t.png)|
 
 
 ## [[Build Documentation]]
