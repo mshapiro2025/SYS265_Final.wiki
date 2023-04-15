@@ -17,5 +17,11 @@
 * [[MGMT1]]
 * [[W1]]
 * [[W2]]
+* [[MGMT2]]
+* [[DHCP1]
+* [[DHCP2]
+* [[UTIl]]
+* [[DFS1]]
+* [[DFS2]]
 
 ## [Network Map](https://github.com/mshapiro2025/SYS265_Final/blob/main/SYS265%20Final.jpeg)
