@@ -2,7 +2,7 @@
 
 ## Network Configuration
 ```
-IP: 172.16.1.14
+IP: 172.16.1.20
 Gateway: 172.16.1.2
 Subnet: 255.255.255.0
 DNS1: 172.16.1.12
