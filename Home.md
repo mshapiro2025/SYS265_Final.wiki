@@ -9,6 +9,11 @@
 |Routing Works|Sytems can talk to one another and route to the internet.|[1](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-routing)|
 |Domain users created|Domain users are created and have appropriate permissions.| [2](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-domain-joined-workstations)     |
 |Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[3](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-redundant-adds--dns)|
+|Redundant Linux DHCP|DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.| |
+|Ansible Controller and Nodes Configured| | |
+| Util is domain joined| | |
+|MGMT02 configured| | |
+
 
 ## [[Build Documentation]]
 * [[FW1]]
