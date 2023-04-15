@@ -23,7 +23,7 @@ DNS2: 172.16.1.13
 ![](https://i.imgur.com/oQZSCOB.png)
 
 ### Windows machines
-* From an administrative console run 
+* From an administrative console run:
 ```
 # Install ssh Server service
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
