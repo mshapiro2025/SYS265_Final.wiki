@@ -9,7 +9,7 @@
 |Routing Works|Sytems can talk to one another and route to the internet.|[1](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-routing)|
 |Domain users created|Domain users are created and have appropriate permissions.| [2](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-domain-joined-workstations)     |
 |Redundant ADDS|Redundat ADDS such that either could be done and that domain servicers are still provided.|[3](https://github.com/mshapiro2025/SYS265_Final/wiki/1#testing-redundant-adds--dns)|
-|Redundant Linux DHCP|DHCP1 and DHCP2 provide redundant DHCP services to the LAN.| |
+|Redundant Linux DHCP|DHCP1 and DHCP2 provide redundant DHCP services to the LAN.|[4](https://github.com/mshapiro2025/SYS265_Final/wiki/2#redundant-dhcp-configured-on-dhcp1-and-dhcp2) |
 |Ansible Controller and Nodes Configured|Ansible is configured and can control the entire domain, with the exception of Windows workstations and the firewall.|[5](https://github.com/mshapiro2025/SYS265_Final/wiki/2#ansible-configured-on-manged-on-mgtmt2) |
 | Util is domain joined|Util is domain joined and can be logged into by a domain user| |
 |MGMT02 configured|MGMT2 is configured with ansible installed| [5](https://github.com/mshapiro2025/SYS265_Final/wiki/2#ansible-configured-on-manged-on-mgtmt2)|
