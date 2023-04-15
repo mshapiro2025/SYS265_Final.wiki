@@ -23,6 +23,7 @@ DNS2: 172.16.1.13
 ![](https://i.imgur.com/oQZSCOB.png)
 
 ### Windows machines
+* Create a deployer user with domain admin if not already created.
 * From an administrative console run:
 ```
 # Install ssh Server service
