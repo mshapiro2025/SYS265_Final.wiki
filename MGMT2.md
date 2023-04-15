@@ -19,6 +19,7 @@ DNS2: 172.16.1.13
 * Create and copy an ssh key to the machines for management to allow for passwordless access.
 * Install ansible on mgmt2 with `sudo apt install ansible sshpass python3-paramiko`
 * Configure inventory.txt file is shown below:
+
 ![](https://i.imgur.com/oQZSCOB.png)
 
 ### Windows machines
