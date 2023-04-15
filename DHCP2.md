@@ -1,11 +1,11 @@
-Nmtui to set address and hostname
-Useradd -m placeholder
-Passwd placeholder
-Usermod -aG wheel placeholder
-Sudo yum install dhcp
-Nano /etc/dhcp/dhcpd.conf
-Systemctl start dhcpd
-Systemctl enable dhcpd
-Firewall-cmd –add-service=dhcp –permanent
-Firewall-cmd –reload
-Add DNS records on MGMT01
+- nmtui to set address and hostname
+- useradd -m placeholder
+- passwd placeholder
+- usermod -aG wheel placeholder
+- sudo yum install dhcp
+- nano /etc/dhcp/dhcpd.conf
+- systemctl start dhcpd
+- systemctl enable dhcpd
+- firewall-cmd –add-service=dhcp –permanent
+- firewall-cmd –reload
+- Add DNS records on MGMT01
