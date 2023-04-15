@@ -15,3 +15,8 @@ DNS1: 172.16.1.2
 4. Install Forest using `Install-ADDSForest -DomainName placeholder.local`
 5. reboot
 6. Login with AD account
+
+# Milestone 2
+
+## SSH Configuration
+* Configuration is [here](https://github.com/mshapiro2025/SYS265_Final/wiki/MGMT2#windows-machines)
