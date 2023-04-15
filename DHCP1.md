@@ -12,6 +12,7 @@
 
 - sudo yum install dhcp
 - nano /etc/dhcp/dhcpd.conf
+![](https://i.imgur.com/8d5Sz0t.png)
 - systemctl start dhcpd
 - systemctl enable dhcpd
 - firewall-cmd –add-service=dhcp –permanent
