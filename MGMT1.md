@@ -19,3 +19,15 @@ DNS2: 172.16.1.13
 7. Configure adm and unprivileged accounts.
 8. Add reverse lookup zone in DNS manager.
 9. Add A records for machines on network.
+
+
+
+## Configure GPO for W1 and W2 with RDP
+1. Go to Active Directory Users and Computers
+2. Create a new GPO
+3. Create a group within that GPO
+4. Go to Computers
+5. Right-click W1 and W2 and add them to the new group
+6. Go to Group Policy Management
+7. Create a new Group Policy and link it to the new GPO
+8. Enable Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections
