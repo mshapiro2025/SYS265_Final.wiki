@@ -5,3 +5,6 @@
 - sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
 - realm join --user=admin@placeholder.local placeholder.local
 - realm list
+
+## Sudo linux-admins group
+* Add `%PLACEHOLDER\\linux-admins ALL=(ALL) ALL` to `/etc/sudoers.d/sys265`
