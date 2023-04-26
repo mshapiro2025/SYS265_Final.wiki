@@ -16,7 +16,7 @@
 |MGMT02 configured|MGMT2 is configured with ansible installed| [5](https://github.com/mshapiro2025/SYS265_Final/wiki/2#ansible-configured-on-manged-on-mgtmt2)|
 |Docker service deployed| | |
 |DFS based profiles| | |
-|Ansible Services| | |
+|Ansible Services| | [7](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-services)|
 |Ansible Users| | |
 |Group Policy Completed| | |
 
