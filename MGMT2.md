@@ -36,3 +36,15 @@ Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsoleP
 
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ```
+
+# Ansible-Playbook
+Ansible has already been configured so this will only discuss the playbooks.
+
+## Ansible services on util
+* Make a new directory for the playbook and then make a new folder inside of the new directory named sites, which will contain the files for the site.
+* the yml file can be found [here]()
+* run with `ansible-playbook ../inventory.txt util nginx.yml`
+
+## Ansible package management
+## Ansible User management
+
