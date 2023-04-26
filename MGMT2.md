@@ -98,3 +98,24 @@ Ansible has already been configured so this will only discuss the playbooks.
 ```
 * run the playbook with `ansible-playbook -i inventory.txt add_linux_user.yml`
 
+### New Windows Domain User
+* copy the following to the yml file:
+```
+- name: add windows domain user
+  hosts: dc1-placeholder
+
+  tasks:
+  - name: Add ansible user to windows domain
+  win_domain_user:
+    name: ansible
+    password: system265!
+    state: present
+    upn: "ansible@placeholder.local"
+    groups:
+      - Domain Users
+    path: "cn=users, dc=placeholder, dc=local"
+
+```
+* Run the playbook with `ansible-playbook -i inventory.txt windows_domain_user.yml -u deployer@placeholder.local --ask-pass`
+
+
