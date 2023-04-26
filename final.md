@@ -5,3 +5,10 @@
 * Below shows the expected rulsts for the yum httpd installation:
 ![](https://i.imgur.com/jDqJs1j.png)
 
+## Ansible service on util
+* The service on util is a webserver so showing that the playbook runs correctly and the webserver is accessible shows that it is working.
+* Below shows the expected output of the ansible playbook.
+![](https://i.imgur.com/MU6OhXe.png)
+* Below shows the expected output of the webserver:
+![](https://i.imgur.com/KJe84Jq.png)
+
