@@ -43,7 +43,7 @@ Ansible has already been configured so this will only discuss the playbooks.
 ## Ansible services on util
 * Make a new directory for the playbook and then make a new folder inside of the new directory named sites, which will contain the files for the site.
 * the yml file can be found [here]()
-* run with `ansible-playbook ../inventory.txt util nginx.yml`
+* run with `ansible-playbook -i ../inventory.txt util nginx.yml`
 
 ## Ansible package management
 ## Ansible User management
