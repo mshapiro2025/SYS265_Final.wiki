@@ -36,9 +36,13 @@ Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsoleP
 
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ```
+# Linux-admins group
+* Using ad users and computers, add a new group named Linux-admins.
+* Add the admin user to this group.
+
 
 # Ansible-Playbook
-Ansible has already been configured so this will only discuss the playbooks.
+ Ansible has already been configured so this will only discuss the playbooks.
 
 ## Ansible services on util
 * Make a new directory for the playbook and then make a new folder inside of the new directory named sites, which will contain the files for the site.
