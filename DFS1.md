@@ -43,11 +43,6 @@
 	<li>Click Create</li>
 </ol>
 
-<h3>Configuring Software Repository</h3>
-<p>A software repository is a shared folder on the DFS that contains software installers. To configure the software repository:</p>
-<ol>
-	<li
-
 <h1>Deploying Desktop Wallpaper using DFS (Distributed File System)</h1>
 
 <h2>Step 1: Create a Shared Folder on the DFS Server</h2>
