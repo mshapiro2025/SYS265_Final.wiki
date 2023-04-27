@@ -12,3 +12,7 @@
 * Below shows the expected output of the webserver:
 ![](https://i.imgur.com/KJe84Jq.png)
 
+# Dockerized CMS - Mediawiki
+* The Dockerized content management system is Mediawiki with a MariaDB database. 
+* Below shows the expected webpage when the Docker container is running:
+![](https://i.imgur.com/1pwgA1W.png)
