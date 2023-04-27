@@ -3,6 +3,7 @@
 ## Milestone Videos
 * [Milestone 1](https://drive.google.com/file/d/10XiAwp4BFD1M054fvxHnFKE2IrMkMDML/view?usp=sharing)
 * [Milestone 2](https://drive.google.com/file/d/1svBDXYsDtJvM_2lfEwHSXTs4UGF74zZw/view?usp=sharing)
+* [Milestone 3](https://drive.google.com/file/d/1WPxEZD9SF-5tyuKgPk3QhXnbbQMIJSYo/view?usp=sharing)
 
 ## rvtm
 | Requirement | Description | Test |
