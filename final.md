@@ -12,6 +12,20 @@
 * Below shows the expected output of the webserver:
 ![](https://i.imgur.com/KJe84Jq.png)
 
+# Ansible users
+
+## Ansible linux user:
+* The creation of the ansible linux user can be tested by ssh into the system of which they were added and using whoami to confirm.
+* The expected outcome of this is shown below:
+![](https://i.imgur.com/soyl2UL.png)
+![](https://i.imgur.com/D2UPTzj.png)
+
+## Ansible domain user:
+* The creation of the ansible domain user can be seen by it being visible in user and computers and can be logged into on a domain system.
+* The expected outcome of attempting to login as the new user is show below:
+![](https://i.imgur.com/6yGwx7C.png)
+![](https://i.imgur.com/Y9UXaSs.png)
+
 # Dockerized CMS - Mediawiki
 * The Dockerized content management system is Mediawiki with a MariaDB database. 
 * Below shows the expected webpage when the Docker container is running:
