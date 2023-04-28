@@ -4,7 +4,6 @@
 * [[1]]
 * [[2]]
 * [3](final)
-* [4](https://github.com/mshapiro2025/SYS265_Final/wiki/final#dfs-deployment-and-replication)
 
 ### [[Build Documentation]]
 * [[FW1]]
