@@ -17,8 +17,8 @@
 |MGMT02 configured|MGMT2 is configured with ansible installed| [5](https://github.com/mshapiro2025/SYS265_Final/wiki/2#ansible-configured-on-manged-on-mgtmt2)|
 |Docker service deployed|Mediawiki is configured through docker-compose and can be accessed via W1|[8](https://github.com/mshapiro2025/SYS265_Final/wiki/Docker#mediawiki-with-docker-compose)|
 |DFS based profiles| | |
-|Ansible Services| | [7](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-services)|
-|Ansible Users| | |
+|Ansible Services|Ansible playbooks that install services using yum and apt. | [7](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-services)|
+|Ansible Users|Ansible playbooks that add Linux local users and Domain Users |[9](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-users) |
 |Group Policy Completed| | |
 
 
