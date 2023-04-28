@@ -19,7 +19,7 @@
 |DFS based profiles|Domain group policy created that moves W1 and W2 user profiles and home directories to a DFS share.|[11](https://github.com/mshapiro2025/SYS265_Final/wiki/final#dfs-deployment-and-replication)
 |Ansible Services|Ansible playbooks that install services using yum and apt. | [7](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-services)|
 |Ansible Users|Ansible playbooks that add Linux local users and Domain Users |[9](https://github.com/mshapiro2025/SYS265_Final/wiki/final#ansible-users) |
-|Group Policy Completed| | |
+|Group Policy Completed|RDP group policy that allows w1 to rdp to w2|[12](https://github.com/mshapiro2025/SYS265_Final/wiki/final#group-policy) |
 
 
 ## [[Build Documentation]]
