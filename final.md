@@ -46,3 +46,7 @@
 ![](https://i.imgur.com/bqnKHAr.png)
 * Below shows the expected output of W1 RDPing in to MGMT1:
 ![](https://i.imgur.com/iGnqyrw.png)
+
+## Dfs Deployment and Replication
+Below shows the replication of data to servers through DFS management:
+<img width="849" alt="image" src="https://user-images.githubusercontent.com/89802550/235049880-e3fa248b-8033-4a8c-899d-47f14a703d53.png"><img width="933" alt="image" src="https://user-images.githubusercontent.com/89802550/235050086-9e3ae714-4023-409c-af33-b2815a155ab9.png"><img width="954" alt="image" src="https://user-images.githubusercontent.com/89802550/235050163-9589efb6-6f79-4868-82f0-b30ad8afd5fe.png">
