@@ -26,6 +26,11 @@
 ![](https://i.imgur.com/6yGwx7C.png)
 ![](https://i.imgur.com/Y9UXaSs.png)
 
+# Linux-admin group
+* The successful elevation to root of a domain member of the linux admin group shows that the linux admins have root access:
+* This can be shown below:
+![](https://i.imgur.com/fIt4Be1.png)
+
 # Dockerized CMS - Mediawiki
 * The Dockerized content management system is Mediawiki with a MariaDB database. 
 * Below shows the expected webpage when the Docker container is running:
